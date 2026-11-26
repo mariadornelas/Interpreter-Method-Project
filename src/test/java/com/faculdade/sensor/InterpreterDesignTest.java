@@ -10,7 +10,6 @@ import java.util.Arrays;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
-/** Testes de projeto: garantem que a estrutura do Interpreter foi respeitada. */
 class InterpreterDesignTest {
 
     private static final List<Class<?>> NAO_TERMINAIS =
@@ -70,7 +69,6 @@ class InterpreterDesignTest {
 
     @Test
     void novaExpressaoDeveFuncionarNaArvoreSemMudarNadaDoQueExiste() {
-        // uma expressão inventada só aqui: "o sensor está em manutenção"
         Expressao emManutencao = ctx -> ctx.contem("manutencao");
         Expressao regra = new ExpressaoE(
                 new ExpressaoNao(emManutencao),

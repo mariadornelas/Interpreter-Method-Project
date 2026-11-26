@@ -1,6 +1,5 @@
 package com.faculdade.sensor;
 
-/** Expressão falsa, de resultado fixo, que conta quantas vezes foi interpretada. */
 class ExpressaoEspia implements Expressao {
 
     private final boolean resultado;

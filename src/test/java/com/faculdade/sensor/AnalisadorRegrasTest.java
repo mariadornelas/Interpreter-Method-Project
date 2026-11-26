@@ -28,7 +28,6 @@ class AnalisadorRegrasTest {
         return assertThrows(RegraInvalidaException.class, () -> analisar(texto), "texto: " + texto);
     }
 
-    // ---------------------------------------------------------------- o que deve ser aceito
 
     @Nested
     class Aceitos {
@@ -138,7 +137,6 @@ class AnalisadorRegrasTest {
         }
     }
 
-    // ---------------------------------------------------------------- forma canônica
 
     @Nested
     class FormaCanonica {
@@ -165,8 +163,6 @@ class AnalisadorRegrasTest {
             }
         }
     }
-
-    // ---------------------------------------------------------------- o que deve ser recusado
 
     @Nested
     class Recusados {

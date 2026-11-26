@@ -26,7 +26,6 @@ class MotorRegrasTest {
         return regras.stream().map(Regra::nome).toList();
     }
 
-    // ---------------------------------------------------------------- cadastro
 
     @Test
     void deveCadastrarRegrasAPartirDoTexto() {
@@ -65,7 +64,6 @@ class MotorRegrasTest {
         assertThrows(UnsupportedOperationException.class, () -> motor.nomes().add("x"));
     }
 
-    // ---------------------------------------------------------------- interpretação
 
     @Test
     void nenhumaRegraDeveDispararEmSituacaoCalma() {
@@ -116,8 +114,6 @@ class MotorRegrasTest {
         assertEquals(3, motor.total());
     }
 
-    // ---------------------------------------------------------------- nível geral
-
     @Test
     void nivelGeralSemRegrasDisparadasDeveSerNormal() {
         assertEquals(Nivel.NORMAL, motor.nivelGeral(situacao(55, 500, 1)));
@@ -149,7 +145,6 @@ class MotorRegrasTest {
         assertEquals(Nivel.NORMAL, m.nivelGeral(Contexto.vazio().com("temperatura", 20)));
     }
 
-    // ---------------------------------------------------------------- Regra
 
     @Test
     void regraDeveValidarOsArgumentos() {

@@ -72,8 +72,6 @@ class ExpressoesTest {
         }
     }
 
-    // ---------------------------------------------------------------- nonterminals
-
     @Nested
     class ExpressaoETest {
         @Test
